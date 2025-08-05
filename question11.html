@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUESTION 11</title>
+</head>
+<body>
+    <h1>QUESTION 11</h1>
+    <script>
+        
+        function countEachVowel(sentence) {
+  const vowels = { a: 0, e: 0, i: 0, o: 0, u: 0 };
+  for (let char of sentence.toLowerCase()) {
+    if (vowels.hasOwnProperty(char)) {
+      vowels[char]++;
+    }
+  }
+  return vowels;
+}
+console.log(countEachVowel("Beautiful day at the zoo"));
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question10</title>
+</head>
+<body>
+    <h1>QUESTION 10</h1>
+    <script>
+        // Literal Object
+const post1 = {
+  postId: 123456789,
+  author: {
+    userId: "ugyy7gh7",
+    name: "John Doe",
+    profilePicture: "https://url.net/123/pic.jpg"
+  },
+
+  content: [
+    { mediaType: "image", mediaUrl: "https://url.net/123/pic3.jpg" },
+    { mediaType: "video", mediaUrl: "https://url.net/123/pic4.jpg" }
+  ],
+
+  engagements: {
+   likes : 245,
+   loves : 34,
+   haha: 67,
+   wow: 23,
+   sad :0,
+   angry: 0,
+   shares: 45,
+  },
+  comments: [
+    { commentId: "c767", userId: "uytutyt6", text: "Gojasi wa kwathu!", timestamp: "2025-08-04T09:15:00Z" },
+    { commentId: "c768", userId: "yyytywe", text: "Looking great my dear!", timestamp: "2025-08-04T09:15:00Z" }
+  ],
+  privacy: "public",
+  createdAt: "2025-08-04T08:30:00Z",
+  updatedAt: "2025-08-04T09:00:00Z",
+  tags: ["Alice Wawukali", "James Wantali", "Peter Woyera"]
+};
+
+// Class Object
+class Post {
+  constructor(postId, author) {
+    this.postId = postId;
+    this.author = author;
+  }
+}
+const post2 = new Post(123456789, { name: "John Doe" });
+
+// Constructor Function
+function PostO(postId, author) {
+  this.postId = postId;
+  this.author = author;
+}
+const post3 = new Post(123456789, { name: "John Doe" });
+
+// Update object
+post1.comments.push({ commentId: "c769", userId: "user123", text: "Awesome!", timestamp: new Date().toISOString() });
+post1.engagements.likes += 1;
+post1.tags.pop(); // Delete one tag
+
+// JSON conversion
+const jsonPost = JSON.stringify(post1);//JS to JSON 
+const backToJS = JSON.parse(jsonPost);//JSON to JS 
+
+console.log(backToJS);
+
+    </script>
+    
+</body>
+</html>

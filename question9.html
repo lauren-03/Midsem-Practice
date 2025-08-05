@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question 9</title>
+</head>
+<body>
+   <h1>QUESTION 9</h1> 
+   <script>
+    function countVowels(sentence) {
+    let vowels = "aeiouAEIOU";
+    let count = 0;
+    for (let char of sentence) {
+        if (vowels.includes(char)) {
+            count++;
+        }
+    }
+    return count;
+}
+
+                     
+console.log(countVowels("Lauren Gulule"));  
+   </script>
+</body>
+</html>

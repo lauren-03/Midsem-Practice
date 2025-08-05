@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question2</title>
+</head>
+<body>
+    <script>
+ //  typeof .... used to find the type of a variable
+let name = "Lauren";
+let age = 25;
+let isActive = true;
+
+console.log("typeof name:", typeof name);      
+console.log("typeof age:", typeof age);        
+console.log("typeof isActive:", typeof isActive);
+
+// instanceof ...used to check if an object is an instance of a specific class or constructor
+function Person(firstName, lastName) {
+    this.firstName = firstName;
+    this.lastName = lastName;
+}
+
+let person1 = new Person("Lauren", "Gulule");
+console.log("person1 instanceof Person:", person1 instanceof Person); 
+
+// delete..... used to remove a property from an object
+let student = {
+    name: "John",
+    age: 20,
+    grade: "A"
+};
+
+console.log("Before delete:", student);
+delete student.grade; 
+console.log("After delete:", student);
+
+    </script>
+</body>
+</html>
